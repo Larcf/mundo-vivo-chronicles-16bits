@@ -1,0 +1,89 @@
+{
+  "consumables": {
+    "health_potion": {
+      "id": "health_potion",
+      "name": "Poção de Vida",
+      "type": "consumable",
+      "subtype": "potion",
+      "description": "Restaura 50 pontos de vida.",
+      "basePrice": 50,
+      "weight": 0.5,
+      "stackable": true,
+      "maxStack": 10,
+      "properties": {
+        "effect": "heal",
+        "potency": 50,
+        "duration": 0
+      }
+    },
+    "bread": {
+      "id": "bread",
+      "name": "Pão",
+      "type": "consumable",
+      "subtype": "food",
+      "description": "Pão fresco. Restaura 20 de fome.",
+      "basePrice": 5,
+      "weight": 0.5,
+      "stackable": true,
+      "maxStack": 20,
+      "properties": {
+        "nutrition": 20,
+        "quality": 1
+      }
+    }
+  },
+  "weapons": {
+    "wooden_sword": {
+      "id": "wooden_sword",
+      "name": "Espada de Madeira",
+      "type": "weapon",
+      "subtype": "sword",
+      "description": "Uma espada básica de madeira.",
+      "basePrice": 100,
+      "weight": 2.0,
+      "stackable": false,
+      "properties": {
+        "damage": 10,
+        "speed": 1.0,
+        "requirement": {
+          "strength": 5
+        },
+        "slots": ["mainHand"]
+      }
+    }
+  },
+  "armor": {
+    "leather_armor": {
+      "id": "leather_armor",
+      "name": "Armadura de Couro",
+      "type": "armor",
+      "subtype": "chest",
+      "description": "Armadura básica de couro.",
+      "basePrice": 150,
+      "weight": 3.0,
+      "stackable": false,
+      "properties": {
+        "defense": 5,
+        "requirement": {
+          "dexterity": 8
+        },
+        "slots": ["chest"]
+      }
+    }
+  },
+  "materials": {
+    "wood": {
+      "id": "wood",
+      "name": "Madeira",
+      "type": "material",
+      "description": "Madeira para construção e crafting.",
+      "basePrice": 10,
+      "weight": 2.0,
+      "stackable": true,
+      "maxStack": 50,
+      "properties": {
+        "quality": 1
+      }
+    }
+  }
+}

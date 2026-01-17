@@ -1,0 +1,94 @@
+{
+  "cities": {
+    "sao_paulo": {
+      "id": "sao_paulo",
+      "name": "São Paulo",
+      "description": "A maior cidade do Brasil, cheia de oportunidades e segredos.",
+      "districts": {
+        "downtown": {
+          "name": "Centro",
+          "type": "commercial",
+          "property_prices": 500000,
+          "crime_rate": 0.3,
+          "magic_presence": 0.1
+        },
+        "residential": {
+          "name": "Residencial",
+          "type": "residential",
+          "property_prices": 300000,
+          "crime_rate": 0.1,
+          "magic_presence": 0.05
+        },
+        "commercial": {
+          "name": "Comercial",
+          "type": "commercial",
+          "property_prices": 700000,
+          "crime_rate": 0.2,
+          "magic_presence": 0.15
+        },
+        "industrial": {
+          "name": "Industrial",
+          "type": "industrial",
+          "property_prices": 200000,
+          "crime_rate": 0.4,
+          "magic_presence": 0.2
+        },
+        "dangerous": {
+          "name": "Zona Perigosa",
+          "type": "dangerous",
+          "property_prices": 100000,
+          "crime_rate": 0.8,
+          "magic_presence": 0.5
+        }
+      },
+      "unlock_requirements": {
+        "level": 1,
+        "money": 0
+      }
+    }
+  },
+  "magic_system": {
+    "unlock_requirements": {
+      "real_level": 5,
+      "event": "encounter_guardian"
+    },
+    "classes": {
+      "warrior": {
+        "name": "Guerreiro",
+        "description": "Especialista em combate corpo a corpo.",
+        "requirements": {
+          "strength": 15,
+          "discovery": "complete_tutorial"
+        }
+      },
+      "mage": {
+        "name": "Mago",
+        "description": "Mestre das artes arcanas.",
+        "requirements": {
+          "intelligence": 15,
+          "discovery": "find_spellbook"
+        }
+      }
+    }
+  },
+  "economy": {
+    "inflation_rate": 0.001,
+    "tax_rate": 0.15,
+    "starting_money": 1000,
+    "daily_expenses": 50
+  },
+  "time_system": {
+    "real_time_to_game_time": 60,
+    "day_length_minutes": 24,
+    "seasons": {
+      "spring": {
+        "duration_days": 30,
+        "weather_weights": {
+          "sunny": 0.6,
+          "rainy": 0.3,
+          "stormy": 0.1
+        }
+      }
+    }
+  }
+}

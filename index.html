@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mundo Vivo: Chronicles 16-bits</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="description" content="RPG sandbox 16-bits com mundo moderno e magia oculta">
+    <meta name="theme-color" content="#1a1a2e">
+</head>
+<body>
+    <!-- Container principal do jogo -->
+    <div id="game-container">
+        <!-- Canvas para renderização do jogo -->
+        <canvas id="game-canvas" width="384" height="216"></canvas>
+        
+        <!-- HUD Overlay -->
+        <div id="hud-overlay">
+            <!-- HUD será renderizado dinamicamente -->
+        </div>
+        
+        <!-- Sistema de diálogos -->
+        <div id="dialogue-system" class="hidden">
+            <div class="dialogue-box">
+                <div class="dialogue-portrait"></div>
+                <div class="dialogue-text"></div>
+                <div class="dialogue-options"></div>
+                <div class="dialogue-continue">[SPACE] Continuar</div>
+            </div>
+        </div>
+        
+        <!-- Inventário -->
+        <div id="inventory-system" class="hidden">
+            <div class="inventory-container">
+                <div class="inventory-header">
+                    <h2>Inventário</h2>
+                    <div class="inventory-stats">
+                        <span class="money">R$ 0</span>
+                        <span class="weight">0/100 kg</span>
+                    </div>
+                </div>
+                <div class="inventory-grid">
+                    <!-- Slots serão gerados dinamicamente -->
+                </div>
+                <div class="inventory-footer">
+                    <button class="btn-close">Fechar (I)</button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Menu principal -->
+        <div id="main-menu" class="screen">
+            <div class="menu-container">
+                <h1 class="game-title">Mundo Vivo</h1>
+                <h2 class="game-subtitle">Chronicles 16‑bits</h2>
+                
+                <div class="menu-options">
+                    <button id="btn-new-game" class="menu-btn">Nova Jornada</button>
+                    <button id="btn-load-game" class="menu-btn">Continuar</button>
+                    <button id="btn-options" class="menu-btn">Opções</button>
+                    <button id="btn-credits" class="menu-btn">Créditos</button>
+                </div>
+                
+                <div class="menu-footer">
+                    <div class="version">MVP Alpha v0.1.0</div>
+                    <div class="save-info">Slots: <span id="save-slots">0/10</span></div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Tela de criação de personagem -->
+        <div id="character-creation" class="screen hidden">
+            <div class="creation-container">
+                <h2>Criação do Personagem</h2>
+                <!-- Conteúdo será gerado dinamicamente -->
+            </div>
+        </div>
+        
+        <!-- Tela de loading -->
+        <div id="loading-screen" class="screen">
+            <div class="loading-container">
+                <div class="loading-spinner"></div>
+                <div class="loading-text">Carregando Mundo Vivo...</div>
+                <div class="loading-progress">
+                    <div class="progress-bar">
+                        <div class="progress-fill"></div>
+                    </div>
+                    <div class="progress-text">0%</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Scripts -->
+    <script type="module" src="src/main.js"></script>
+    
+    <!-- Analytics -->
+    <script>
+        // Coleta anônima de analytics
+        if (window.location.hostname !== 'localhost') {
+            const analyticsScript = document.createElement('script');
+            analyticsScript.src = 'https://www.google-analytics.com/analytics.js';
+            analyticsScript.async = true;
+            document.head.appendChild(analyticsScript);
+        }
+    </script>
+</body>
+</html>

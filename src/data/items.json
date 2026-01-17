@@ -1,0 +1,69 @@
+{
+  "items": [
+    {
+      "id": "bread",
+      "name": "Pão",
+      "type": "food",
+      "rarity": "common",
+      "value": 5,
+      "weight": 0.5,
+      "description": "Pão fresco da padaria",
+      "effects": {
+        "hunger": 20
+      }
+    },
+    {
+      "id": "water_bottle",
+      "name": "Garrafa de Água",
+      "type": "drink",
+      "rarity": "common",
+      "value": 3,
+      "weight": 1.0,
+      "description": "Água mineral",
+      "effects": {
+        "thirst": 30
+      }
+    },
+    {
+      "id": "basic_sword",
+      "name": "Espada Básica",
+      "type": "weapon",
+      "subtype": "sword",
+      "rarity": "common",
+      "value": 100,
+      "weight": 3.0,
+      "damage": 15,
+      "description": "Espada de aço básica"
+    },
+    {
+      "id": "health_potion_small",
+      "name": "Poção de Vida Pequena",
+      "type": "potion",
+      "rarity": "uncommon",
+      "value": 50,
+      "weight": 0.5,
+      "description": "Recupera 50 pontos de vida",
+      "effects": {
+        "heal": 50
+      }
+    },
+    {
+      "id": "mana_crystal",
+      "name": "Cristal de Mana",
+      "type": "magic",
+      "rarity": "rare",
+      "value": 500,
+      "weight": 1.0,
+      "description": "Cristal que emana energia mágica",
+      "effects": {
+        "manaRegen": 2
+      }
+    }
+  ],
+  "categories": {
+    "consumables": ["food", "drink", "potion"],
+    "equipment": ["weapon", "armor", "accessory"],
+    "resources": ["material", "herb", "mineral"],
+    "magic": ["spellbook", "scroll", "artifact"]
+  }
+}
